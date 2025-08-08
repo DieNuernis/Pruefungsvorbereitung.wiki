@@ -10,6 +10,8 @@ Dieses Wiki enthält alle wichtigen Infos rund um Termine, Vorbereitungsmaterial
 
 ***
 
+🌐 Nützliche Websites zur Vorbereitung
+
 - [fachinformatikerpruefungsvorbereitung.de](https://fachinformatikerpruefungsvorbereitung.de)  
 - [teh-seminare.de](https://www.teh-seminare.de)  
 - [plakos-akademie.de](https://plakos-akademie.de/vorbereitung/abschlusspruefung-fachinformatiker)  
