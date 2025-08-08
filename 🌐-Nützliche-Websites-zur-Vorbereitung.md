@@ -1,5 +1,3 @@
-# 🌐 Nützliche Websites zur Vorbereitung
-
 Hier eine Sammlung hilfreicher Ressourcen für AP1 & AP2:
 
 - [fachinformatikerpruefungsvorbereitung.de](https://fachinformatikerpruefungsvorbereitung.de)  
