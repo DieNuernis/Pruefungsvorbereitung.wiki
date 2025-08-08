@@ -6,5 +6,3 @@ Dieses Wiki enthält alle wichtigen Infos rund um Termine, Vorbereitungsmaterial
 ## 📂 Seitenübersicht
 - [📅 Prüfungstermine](Prüfungstermine)
 - [🌐 Websites zur Vorbereitung](Websites-zur-Vorbereitung)
-- [✅ Checkliste](Checkliste)
-- [📌 Aufgabenübersicht für Ausbilder](Aufgabenübersicht-für-Ausbilder)
