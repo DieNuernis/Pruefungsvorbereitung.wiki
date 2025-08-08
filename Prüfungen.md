@@ -1,8 +1,6 @@
 # 🧾 Prüfungsarchiv – Fachinformatiker
 
-Hier findest du alle gesammelten Zwischen- und Abschlussprüfungen nach Jahr sortiert.  
-Jede Prüfung kann direkt im Repository geöffnet werden. Darunter ist Platz für Kommentare und Bewertungen durch den Ausbilder.
-
+Hier findest du alle gesammelten Zwischen- und Abschlussprüfungen nach Jahr sortiert.
 ---
 
 ## 📂 Abschlussprüfungen
