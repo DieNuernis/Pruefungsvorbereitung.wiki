@@ -17,4 +17,4 @@ Jede Prüfung kann direkt im Repository geöffnet werden. Darunter ist Platz fü
 
 ---
 
-📌 Die Links führen direkt in die jeweiligen Verzeichnisse deines Repos :^)
+📌 Die Links führen direkt in die jeweiligen Verzeichnisse des Repos :^)
