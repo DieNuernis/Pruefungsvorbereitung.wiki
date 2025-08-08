@@ -9,8 +9,8 @@ Jede Prüfung kann direkt im Repository geöffnet werden. Darunter ist Platz fü
 
 ### 📁 Prüfungen nach Jahr:
 
-- [2010](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/2010)
-- [2011](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/2011)
+- [2010](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/2010) - [2011](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/2011)
+
 - [2012](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/2012)
 - [2013](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/2013)
 - [2014](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/2014)
