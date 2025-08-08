@@ -1,4 +1,4 @@
-# 🧾 Prüfungsarchiv – Fachinformatiker
+# 🧾 Prüfungsarchiv
 
 ---
 
