@@ -9,7 +9,7 @@ Jede Prüfung kann direkt im Repository geöffnet werden. Darunter ist Platz fü
 
 ### 📁 Prüfungen nach Jahr:
 
-- [1999](../../blob/main/Prüfungen/Fachinformatiker/AbschlussPruefungen/1999)
+- [1999](https://github.com/DieNuernis/Pruefungsvorbereitung/tree/main/Pr%C3%BCfungen/Fachinformatiker/AbschlussPruefungen/1999)
 - [2000](../../blob/main/Prüfungen/Fachinformatiker/AbschlussPruefungen/2000)
 - [2001](../../blob/main/Prüfungen/Fachinformatiker/AbschlussPruefungen/2001)
 - [2002](../../blob/main/Prüfungen/Fachinformatiker/AbschlussPruefungen/2002)
