@@ -4,6 +4,6 @@ Willkommen zur zentralen Übersicht der Prüfungsvorbereitung für die IHK-Absch
 Dieses Wiki enthält alle wichtigen Infos rund um Termine, Vorbereitungsmaterialien und Aufgabenübersichten.
 
 ## 📂 Seitenübersicht
-- [📅 Prüfungstermine](Prüfungstermine)
 - [🧾 Prüfungsarchiv](Prüfungen)
+- [📅 Prüfungstermine](Prüfungstermine)
 - [🌐 Websites zur Vorbereitung](Websites-zur-Vorbereitung)
