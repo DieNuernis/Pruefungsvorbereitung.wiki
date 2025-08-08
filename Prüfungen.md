@@ -1,6 +1,5 @@
 # 🧾 Prüfungsarchiv – Fachinformatiker
 
-Hier findest du alle gesammelten Zwischen- und Abschlussprüfungen nach Jahr sortiert.
 ---
 
 ## 📂 Abschlussprüfungen
