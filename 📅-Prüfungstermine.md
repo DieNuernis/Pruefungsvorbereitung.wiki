@@ -1,5 +1,3 @@
-# 📅 Prüfungstermine
-
 ## 📝 AP1 – Schriftliche Zwischenprüfung  
 📅 **Datum:** xx.xx.xxxx
 
