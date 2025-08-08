@@ -1,4 +1,3 @@
-# 📘 Prüfungsvorbereitung 
 > **Fachinformatiker für Anwendungsentwicklung**
 
 Willkommen zur zentralen Übersicht der Prüfungsvorbereitung für die IHK-Abschlussprüfung.  
